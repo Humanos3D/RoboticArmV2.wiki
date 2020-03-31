@@ -5,7 +5,7 @@ The Robotic Arm V2 is an update of the _El Medallo_, which is the world's cheape
 1. Preparation
     1. [Parts List](Part-list-V2)
     1. [Patient Information Collection](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Patient-Information)
-    1. File Preparation
+    1. [File Preparation](File-Preparation-V2)
     1. Form Fitting Insert
 1. Manufacture
     1. Printing
