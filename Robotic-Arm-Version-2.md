@@ -9,7 +9,7 @@ The Robotic Arm V2 is an update of the _El Medallo_, wich is the world's cheapes
     1. Form Fitting Insert
 1. Manufacture
     1. Printing
-    1. [Create And Order The PCB Design](Create-And-Order-The-PCB-Design_V2)
+    1. [Create And Order The PCB Design]
     1. EMG Calibration
     1. Loading Code
 1. Assembly
