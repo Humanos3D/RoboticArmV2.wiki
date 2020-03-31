@@ -69,6 +69,7 @@ The only added feature in the arm sizing menu is an option to make the cuff atta
 In this menu you can decide to add a PCB, this will modify the internal motor mount and the arm1 component to allow space and an attachment method for the PCB. The PCB options available to you are: 
 
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-v2-PCBMenu.JPG" width=300 align="middle">
+
 - PCB Width: Enter the width (shorter side) of your PCB from edge to edge. This will modify the CAD files to allow for the correct mounting and space internally for your PCB. 
 - PCH Length: Enter the length of your PCB from edge to edge. This will modify the CAD files to allow for the correct mounting and space internally for your PCB. 
 - PCB Height: This determines the height of the pegs that clip to the PCB. If your PCB is on a flat surface measure the distance between the surface and the top of the board. 
