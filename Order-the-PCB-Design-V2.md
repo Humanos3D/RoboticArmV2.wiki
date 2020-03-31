@@ -1,3 +1,7 @@
+
+# **Introduction**
+
+Here is the electronic part list that make up the main circuitry and the pocedure to order the PCB design of the Robotic Arm V2, if you want to learn about the creation process of the PCB, the software that was implemented and where to download it, or if you want to change the design you can go [here](https://github.com/enable-medellin/RoboticArmV2/wiki/Create-the-PCB-Design-V2) 
 # **1. Order The PCB**
 
 To order the PCB go to the next [page](https://www.pcbway.com/orderonline.aspx?x=100&y=100&num=10&Layersquote=2&Thicknessquote=1.6), create an account and put the next PCB specifications:
