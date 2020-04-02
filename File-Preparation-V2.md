@@ -1,6 +1,6 @@
 # Introduction
 
-This document will walk you though using OpenSCAD to size and make printable STL files for the Robotic Arm V2. You should already have the required patient measurements from the [Patient Information](v1-Patient-Information)
+This document will walk you though using OpenSCAD to size and make printable STL files for the Robotic Arm V2. You should already have the required patient measurements from the [Patient Information](https://github.com/enable-medellin/el-medallo-bionic-arm/wiki/v1-Patient-Information)
 
 # Downloading and Installing OpenSCAD
 To download and install OpenSCAD you need the latest development snapshot to be able to use the customizer feature. Unlike the old stable version which has a yellow program icon, the development snapshot has a blue icon. You can find it here: [http://www.openscad.org/downloads.html#snapshots](http://www.openscad.org/downloads.html#snapshots), if you want to learn how to use the software for the first time you can check the [file preparation](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-File-Preparation) for the previous version, there is a detailed explanation on how to change parameters and sizing all the elements.
