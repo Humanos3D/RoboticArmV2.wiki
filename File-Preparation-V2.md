@@ -1,6 +1,6 @@
 # Introduction
 
-This document will walk you though using OpenSCAD to size and make printable STL files for the Robotic Arm V2. You should already have the required patient measurements from the [Patient Information](https://github.com/enable-medellin/el-medallo-bionic-arm/wiki/v1-Patient-Information)
+This document will walk you through the process of using OpenSCAD to size and make printable STL files for the Robotic Arm V2. You should already have the required patient measurements from the [Patient Information](https://github.com/enable-medellin/el-medallo-bionic-arm/wiki/v1-Patient-Information)
 
 # Downloading and Installing OpenSCAD
 To download and install OpenSCAD you need the latest development snapshot to be able to use the customizer feature. Unlike the old stable version which has a yellow program icon, the development snapshot has a blue icon. You can find it here: [http://www.openscad.org/downloads.html#snapshots](http://www.openscad.org/downloads.html#snapshots), if you want to learn how to use the software for the first time you can check the [file preparation](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-File-Preparation) for the previous version, there is a detailed explanation on how to change parameters and sizing all the elements.
@@ -51,8 +51,6 @@ The position of the stl files in space within the original Kwawu arm constructio
 
 This is also used whenever a part needs to be placed relative to the motor box then applied to the arm part such as access holes, screw holes or cuts to make sure components can still fit. If you need to make a modification to the arm where its position relative to the motor or PCB is essential then you can place it relative to the MotorBox part then apply the OrientMotorBox() translation. 
 
-Dave can explain this better than I can write here. 
-
 ## A guide to using the the customiser
 
 Along with the customisation options already provided by the Kwawu Arm 2.0 there are extra tabs for placing the PCB and to move the newly added internal components.
@@ -71,7 +69,7 @@ In this menu you can decide to add a PCB, this will modify the internal motor mo
 <img src="https://github.com/enable-medellin/robotic-arm/blob/master/wiki_images/Documentation-v2-PCBMenu.JPG" width=300 align="middle">
 
 - PCB Width: Enter the width (shorter side) of your PCB from edge to edge. This will modify the CAD files to allow for the correct mounting and space internally for your PCB. 
-- PCH Length: Enter the length of your PCB from edge to edge. This will modify the CAD files to allow for the correct mounting and space internally for your PCB. 
+- PCB Length: Enter the length of your PCB from edge to edge. This will modify the CAD files to allow for the correct mounting and space internally for your PCB. 
 - PCB Height: This determines the height of the pegs that clip to the PCB. If your PCB is on a flat surface measure the distance between the surface and the top of the board. 
 -PCB Clearance: This controls the extra space above the PCB for it to fit into the forearm. Measure the distance from the top of the board to the highest component on the board. 
 
@@ -84,13 +82,13 @@ These settings allow you to move the internal components of the prosthetic to al
 
 - InternalMotorPosX/Y/Z: These move around the placement of the motor and circuit board within the arm
 - ShowNonPrintedInternals: This displays cad models for the motor, spools and shows the PCB in cyan. This way you can see how the internal components fit and if there are any collisions.
-- PCBX/Y Modifier
+- PCBX/Y Modifier: It does the same function as InternalMotorPosX/Y/Z but with the PCB.
 
 # Using the 'Placement of Internals' menu effectively
 
 Your goal is to move the slider bars around trying to optimise for the following:
 - Least amount of overflow into the arm1 part creating ugly boxes on the exterior of the arm
-- Have sufficient space for the spool to fit on the motor. You can ShowNonPrintedInternals and it will be obvious if the spool is colliding with the arm as it will be cut
+- Have sufficient space for the spool to fit on the motor. You can 'ShowNonPrintedInternals' and it will be obvious if the spool is colliding with the arm as it will be cut
 - Have the spool be relatively central so the tendon is not manipulated unnecessarily 
 
 by: Oliver Vogel-Reed
