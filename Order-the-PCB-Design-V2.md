@@ -38,7 +38,7 @@ Continuing with your order, you will have to upload the zip gerber file you have
 ***
 After that, you can make the payment for the design and wait until it arrives to the address you have entered. Remember to keep all the bills and information they have given you, just in case something goes wrong with the shipping.
 
-# *2. Order And Solder The Devices**
+# **2. Order And Solder The Devices**
 
 Once you have the PCB card, it should be similar as we show you below:
 
