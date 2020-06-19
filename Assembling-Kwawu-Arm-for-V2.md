@@ -74,3 +74,5 @@ Compression Bushing allows the recipient to adjust the position of the hand by 1
 direction and still hold position. You can cut a washer out of the foam you are using for the lining rather then the TPU printed Bushing. The important thing is that the foam provides enough compression to hold the hand at various angles.
 
 <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-ArmBolt.jpg" height="500">
+
+## Attaching the rest of the arm and placing the motorbox
