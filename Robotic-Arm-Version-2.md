@@ -13,7 +13,7 @@ The Robotic Arm V2 is an update of the _El Medallo_, which is the world's cheape
     1. [EMG Calibration](https://github.com/enable-medellin/robotic-arm/wiki/EMG-Calibration-Version-2)
     1. [Loading Code](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Loading-Code)
 1. Assembly
-    1. [Assembling Kwawu Arm](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Assembling-Kwawu-Arm) 
+    1. [Assembling Kwawu Arm](Assembling-Kwawu-Arm-for-V2) 
 1. User Guide
     1. [User Guide](https://github.com/enable-medellin/RoboticArmV2/wiki/Robotic-Arm-V2-User-Guide)
 1. Technical Documentation
