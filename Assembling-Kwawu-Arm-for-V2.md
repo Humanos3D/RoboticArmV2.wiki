@@ -77,7 +77,7 @@ direction and still hold position. You can cut a washer out of the foam you are 
 
 ## Attaching the rest of the arm and placing the motorbox
 
-Before screwing the forearm into the wrist bolt, make sure that the MotorBox piece y suited for the current arm you are assembling. Grab the servomotor and screw the servo horn to it, this is where the rope that contracts the finger is fixed. For this you can use the screw bolt that comes with the servomotor package.
+Before screwing the forearm into the wrist bolt, make sure that the MotorBox piece is suited for the current arm you are assembling. Grab the servomotor and screw the servo horn to it, this is where the rope that contracts the finger is fixed. For this you can use the screw bolt that comes with the servomotor package.
  (insert image)
 
 Screw the servo the motor box in a way that the wiring cables (red, orange and brown) are facing the opposite direction of where the wrist bolt is placed. Then, glue the PCB on the back of the motor box. Don't forget to upload the code first!
