@@ -77,15 +77,16 @@ direction and still hold position. You can cut a washer out of the foam you are 
 
 ## Attaching the rest of the arm and placing the motorbox
 
-Before screwing the forearm into the wrist bolt, make sure that the MotorBox piece is suited for the current arm you are assembling. Grab the servomotor and screw the servo horn to it, this is where the rope that contracts the finger is fixed. For this you can use the screw bolt that comes with the servomotor package.
- (insert image)
+Before screwing the forearm into the wrist bolt, make sure that the MotorBox piece is suited for the current arm you are assembling. Grab the servomotor and screw the servo horn to it, this is where the nylon cord that contracts the finger is fixed. For this you can use the screw bolt that comes with the servomotor package.
+ <img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/1.jpeg" width="300"> 
+ <img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/4.jpeg" width="300"> 
 
 Screw the servo the motor box in a way that the wiring cables (red, orange and brown) are facing the opposite direction of where the wrist bolt is placed. Then, glue the PCB on the back of the motor box. Don't forget to upload the code first!
-(insert image)
+
+<img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/2.jpeg" width="300">
+<img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/3.jpeg" width="300">  
 
 Insert the forearm to the wrist, then tie the nylon cord coming from the wrist bolt trough one of the holes of the servo horn, be sure to make a tight knot and that the cord is placed on the center of this wheel. This is important because the grip of the hand relies on how the cord is tied to the servomotor. After this you can glue or screw the motor box to the inside of the arm, we leave this step to your decision because every forearm can have different widths, so the placement of the motorbox can vary. 
-(insert image)
+<img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/5.jpg" width="700"> 
 
-Place the on/off switch on its respective hole, it does not need of gluing but if you wanna make sure that it will not pop-out, apply some silicon to the borders of the hole and then place the switch. Now we are ready to assemble the cuff to the rest of the prosthetic.
-
-After printing the cuff and the battery holder, insert the battery holder into the cuff without any batteries on them. Then, use the heat gun to shape it around the recipient's tricep, or a cylindrical object with the same radius of the person who is going to wear the robotic arm. Screw the end of the cuff with the forearm and insert the batteries. Now that everything is in place, the robotic arm is ready to be used by the recipient. 
+Place the on/off switch on its respective hole, it does not need of gluing but if you wanna make sure that it will not pop-out, apply some silicon to the borders of the hole and then place the switch. Now we are ready to assemble the cuff to the rest of the prosthetic. After printing the cuff and the battery holder, insert the battery holder into the cuff without any batteries on them. Then, use the heat gun to shape it around the recipient's tricep, or a cylindrical object with the same radius of the person who is going to wear the robotic arm. Screw the end of the cuff with the forearm and insert the batteries. Now that everything is in place, the robotic arm is ready to be used by the recipient. 
