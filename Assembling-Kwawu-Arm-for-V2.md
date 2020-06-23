@@ -78,6 +78,7 @@ direction and still hold position. You can cut a washer out of the foam you are 
 ## Attaching the rest of the arm and placing the motorbox
 
 Before screwing the forearm into the wrist bolt, make sure that the MotorBox piece is suited for the current arm you are assembling. Grab the servomotor and screw the servo horn to it, this is where the nylon cord that contracts the finger is fixed. For this you can use the screw bolt that comes with the servomotor package.
+
  <img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/1.jpeg" width="300"> 
  <img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/4.jpeg" width="300"> 
 
