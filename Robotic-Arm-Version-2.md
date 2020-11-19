@@ -1,6 +1,6 @@
 # Home
 
-The Robotic Arm V2 is an update of the _El Medallo_, which is the world's cheapest-to-fabricate open source bionic prosthetic. Created at eNABLE Medellin. The mechanical design of the device is a variant of the [Kwawu Arm (by Jacquin Buchanan)] (http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). On the next menu, some of these links redirect to steps of the first version since they are the same for this one.
+The Robotic Arm V2 is an update of the _El Medallo_, which is the world's cheapest-to-fabricate open source bionic prosthetic. Created at eNABLE Medellin. as for the moment the mechanical design of the device is a variant of the [Kwawu Arm (by Jacquin Buchanan)] (http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). On the next menu, some of these links redirect to steps of the first version since they are the same for this one.
 
 1. Preparation
     1. [Parts List](Part-list-V2)
